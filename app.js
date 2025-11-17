@@ -64,7 +64,7 @@ if(error){
     
 }else{
     console.log("data", data);
-    window.location.href = `https://rizwanbhatti.github.io/dashboard.html`
+    window.location.href = `dashboard.html`
     
 }
 
